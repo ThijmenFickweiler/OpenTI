@@ -62,7 +62,7 @@ For actually buying all the parts and stuff, you can use the GERBER and the BOM 
 | File | Description |
 |---|---|
 | [OpenTI-84-Gerber.zip](pcb/OpenTI-84-Gerber.zip) | PCB manufacturing GERBER files |
-| [OpenTI-84-BOM.csv](Hardware%20Bill%20of%20Materials.xlsx) | Bill of Materials |
+| [Hardware Bill of Materials.xlsx](Hardware%20Bill%20of%20Materials.xlsx) | Bill of Materials |
 
 The PCB manufacturing files were prepared for production through JLCPCB but will probably work with other manufacturers.
 
